@@ -1,5 +1,13 @@
 # Inventory Forecast AI
 
+## Published time calculator
+
+Time a demand update for one item using recent orders. The example uses an editable time reduction of 12%. Measure real results in a pilot. The capabilities described under the project concept below are outside the scope of this calculator.
+
+[English](https://ziontechgroup.com/inventory-forecast-ai/) · [Português](https://ziontechgroup.com/zion-app-network/lab/pt/inventory-forecast-ai.html) · [Español](https://ziontechgroup.com/zion-app-network/lab/es/inventory-forecast-ai.html) · [Français](https://ziontechgroup.com/zion-app-network/lab/fr/inventory-forecast-ai.html) · [Deutsch](https://ziontechgroup.com/zion-app-network/lab/de/inventory-forecast-ai.html) · [Directory](https://ziontechgroup.com/zion-app-network/projects-en.html#p-inventory-forecast-ai)
+
+## Project concept
+
 **Inventory Forecast AI** forecasts inventory with demand-driven reorder points, safety stock and stockout prevention. Part of the [Zion App Network](https://github.com/Zion-support/zion-app-network) by [Zion Tech Group](https://ziontechgroup.com/).
 
 - 🌐 Live page: https://ziontechgroup.com/inventory-forecast-ai/
@@ -8,7 +16,7 @@
 - 🧰 All tools: https://ziontechgroup.com/tools/
 - 🕸️ Network hub: https://github.com/Zion-support/zion-app-network
 
-## What it does
+### Intended use
 Inputs: sales history, seasonality, lead times, promotions, supplier reliability.
 
 Key capabilities:
